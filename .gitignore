@@ -1,0 +1,16 @@
+# Original media stays local only (GitHub rejects files > 100 MB).
+# What agents use (transcripts, frames in assets/) is versioned.
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.m4a
+*.mp3
+
+.DS_Store
+.env
+.env.*
+.claude/settings.local.json
+
+__pycache__/

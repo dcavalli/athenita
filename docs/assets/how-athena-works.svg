@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606D"/></marker></defs>
+<rect width="1600" height="820" fill="#FFFFFF"/>
+<text x="60" y="72" font-size="34" fill="#1F2933" text-anchor="start" font-weight="700">How Athena works</text>
+<text x="60" y="106" font-size="17" fill="#52606D" text-anchor="start" font-weight="normal">From a shared link to knowledge you can apply: every source is judged, studied with evidence, and pointed at where it can be used.</text>
+<rect x="60" y="143" width="478" height="54" rx="10" fill="#52606D"/>
+<text x="299.0" y="167" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700" letter-spacing="2">INTAKE</text>
+<text x="299.0" y="187" font-size="13" fill="#FFFFFF" fill-opacity="0.9" text-anchor="middle">collect</text>
+<rect x="572" y="143" width="222" height="54" rx="10" fill="#9A5B13"/>
+<text x="683.0" y="167" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700" letter-spacing="2">JUSTICE</text>
+<text x="683.0" y="187" font-size="13" fill="#FFFFFF" fill-opacity="0.9" text-anchor="middle">judge what gets in</text>
+<rect x="828" y="143" width="478" height="54" rx="10" fill="#1D4ED8"/>
+<text x="1067.0" y="167" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700" letter-spacing="2">WISDOM</text>
+<text x="1067.0" y="187" font-size="13" fill="#FFFFFF" fill-opacity="0.9" text-anchor="middle">compile with quality</text>
+<rect x="1340" y="143" width="222" height="54" rx="10" fill="#047857"/>
+<text x="1451.0" y="167" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700" letter-spacing="2">STRATEGY</text>
+<text x="1451.0" y="187" font-size="13" fill="#FFFFFF" fill-opacity="0.9" text-anchor="middle">find where to use it</text>
+<rect x="60" y="215" width="222" height="340" rx="14" fill="#F5F7FA" stroke="#52606D" stroke-opacity="0.35" stroke-width="1.5"/>
+<circle cx="90" cy="249" r="15" fill="#52606D"/>
+<text x="90" y="254.5" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700">1</text>
+<text x="114" y="255" font-size="19" fill="#52606D" text-anchor="start" font-weight="700">Send a source</text>
+<circle cx="82" cy="294" r="3" fill="#52606D"/>
+<text x="94" y="299" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Share → Send to Athena</text>
+<text x="94" y="319" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">(iPhone, iPad, Mac)</text>
+<circle cx="82" cy="350" r="3" fill="#52606D"/>
+<text x="94" y="355" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#3E4C59">gh issue create</tspan> with</text>
+<text x="94" y="375" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">the <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#3E4C59">inbox</tspan> label</text>
+<circle cx="82" cy="406" r="3" fill="#52606D"/>
+<text x="94" y="411" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">A line in <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#3E4C59">inbox/links.md</tspan></text>
+<circle cx="82" cy="442" r="3" fill="#52606D"/>
+<text x="94" y="447" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">A file in <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#3E4C59">inbox/</tspan></text>
+<text x="94" y="467" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">(video, PDF, doc)</text>
+<line x1="286" y1="385.0" x2="312" y2="385.0" stroke="#52606D" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="316" y="215" width="222" height="340" rx="14" fill="#F5F7FA" stroke="#52606D" stroke-opacity="0.35" stroke-width="1.5"/>
+<circle cx="346" cy="249" r="15" fill="#52606D"/>
+<text x="346" y="254.5" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700">2</text>
+<text x="370" y="255" font-size="19" fill="#52606D" text-anchor="start" font-weight="700">Inbox + dedup</text>
+<circle cx="338" cy="294" r="3" fill="#52606D"/>
+<text x="350" y="299" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Every source becomes</text>
+<text x="350" y="319" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">an item in the inbox</text>
+<circle cx="338" cy="350" r="3" fill="#52606D"/>
+<text x="350" y="355" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Links normalized</text>
+<text x="350" y="375" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">(tracking, x.com, youtu.be)</text>
+<circle cx="338" cy="406" r="3" fill="#52606D"/>
+<text x="350" y="411" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Checked against</text>
+<text x="350" y="431" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">everything already triaged</text>
+<circle cx="338" cy="462" r="3" fill="#52606D"/>
+<text x="350" y="467" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Repeats closed as</text>
+<text x="350" y="487" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">duplicates</text>
+<line x1="542" y1="385.0" x2="568" y2="385.0" stroke="#52606D" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="572" y="215" width="222" height="340" rx="14" fill="#FDF6EC" stroke="#9A5B13" stroke-opacity="0.35" stroke-width="1.5"/>
+<circle cx="602" cy="249" r="15" fill="#9A5B13"/>
+<text x="602" y="254.5" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700">3</text>
+<text x="626" y="255" font-size="19" fill="#9A5B13" text-anchor="start" font-weight="700">Triage</text>
+<circle cx="594" cy="294" r="3" fill="#9A5B13"/>
+<text x="606" y="299" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal"><tspan font-weight="700">Adherence 0–5:</tspan> fit with</text>
+<text x="606" y="319" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">your profile</text>
+<circle cx="594" cy="350" r="3" fill="#9A5B13"/>
+<text x="606" y="355" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal"><tspan font-weight="700">Quality 0–5:</tspan> author, concrete,</text>
+<text x="606" y="375" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">actionable, new, reliable</text>
+<circle cx="594" cy="406" r="3" fill="#9A5B13"/>
+<text x="606" y="411" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Both ≥ 3 → incorporate</text>
+<text x="606" y="431" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Otherwise → rejected, logged</text>
+<circle cx="594" cy="462" r="3" fill="#9A5B13"/>
+<text x="606" y="467" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal"><tspan font-weight="700">Reading advice:</tspan> Read the</text>
+<text x="606" y="487" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">original · The study is</text>
+<text x="606" y="507" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">enough · Skip</text>
+<line x1="798" y1="385.0" x2="824" y2="385.0" stroke="#52606D" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="828" y="215" width="222" height="340" rx="14" fill="#EFF4FF" stroke="#1D4ED8" stroke-opacity="0.35" stroke-width="1.5"/>
+<circle cx="858" cy="249" r="15" fill="#1D4ED8"/>
+<text x="858" y="254.5" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700">4</text>
+<text x="882" y="255" font-size="19" fill="#1D4ED8" text-anchor="start" font-weight="700">Study + review</text>
+<circle cx="850" cy="294" r="3" fill="#1D4ED8"/>
+<text x="862" y="299" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">One study per source,</text>
+<text x="862" y="319" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">organized by theme</text>
+<circle cx="850" cy="350" r="3" fill="#1D4ED8"/>
+<text x="862" y="355" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Every claim cites its origin</text>
+<text x="862" y="375" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">(timestamp, section, file:line)</text>
+<circle cx="850" cy="406" r="3" fill="#1D4ED8"/>
+<text x="862" y="411" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Opinion kept apart, marked</text>
+<text x="862" y="431" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">as hypothesis</text>
+<circle cx="850" cy="462" r="3" fill="#1D4ED8"/>
+<text x="862" y="467" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">A reviewer agent checks</text>
+<text x="862" y="487" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">each claim against</text>
+<text x="862" y="507" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">the saved source</text>
+<line x1="1054" y1="385.0" x2="1080" y2="385.0" stroke="#52606D" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1084" y="215" width="222" height="340" rx="14" fill="#EFF4FF" stroke="#1D4ED8" stroke-opacity="0.35" stroke-width="1.5"/>
+<circle cx="1114" cy="249" r="15" fill="#1D4ED8"/>
+<text x="1114" y="254.5" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700">5</text>
+<text x="1138" y="255" font-size="19" fill="#1D4ED8" text-anchor="start" font-weight="700">Consolidate</text>
+<circle cx="1106" cy="294" r="3" fill="#1D4ED8"/>
+<text x="1118" y="299" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Study index</text>
+<circle cx="1106" cy="330" r="3" fill="#1D4ED8"/>
+<text x="1118" y="335" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Principles, with strength</text>
+<text x="1118" y="355" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">by sources: ●○○ → ●●●</text>
+<circle cx="1106" cy="386" r="3" fill="#1D4ED8"/>
+<text x="1118" y="391" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Open tensions when</text>
+<text x="1118" y="411" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">studies disagree</text>
+<circle cx="1106" cy="442" r="3" fill="#1D4ED8"/>
+<text x="1118" y="447" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Benchmark of every triage</text>
+<text x="1118" y="467" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">+ append-only log</text>
+<line x1="1310" y1="385.0" x2="1336" y2="385.0" stroke="#52606D" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1340" y="215" width="222" height="340" rx="14" fill="#ECFDF5" stroke="#047857" stroke-opacity="0.35" stroke-width="1.5"/>
+<circle cx="1370" cy="249" r="15" fill="#047857"/>
+<text x="1370" y="254.5" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700">6</text>
+<text x="1394" y="255" font-size="19" fill="#047857" text-anchor="start" font-weight="700">Apply</text>
+<circle cx="1362" cy="294" r="3" fill="#047857"/>
+<text x="1374" y="299" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Compare with your own</text>
+<text x="1374" y="319" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">systems (targets)</text>
+<circle cx="1362" cy="350" r="3" fill="#047857"/>
+<text x="1374" y="355" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Comparisons on</text>
+<text x="1374" y="375" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">fixed axes</text>
+<circle cx="1362" cy="406" r="3" fill="#047857"/>
+<text x="1374" y="411" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Decision candidates</text>
+<text x="1374" y="431" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">(ADRs)</text>
+<circle cx="1362" cy="462" r="3" fill="#047857"/>
+<text x="1374" y="467" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">Only you approve</text>
+<text x="1374" y="487" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal">a decision</text>
+<line x1="683.0" y1="555" x2="683.0" y2="609" stroke="#CBD2D9" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<line x1="939.0" y1="555" x2="939.0" y2="609" stroke="#CBD2D9" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<line x1="1195.0" y1="555" x2="1195.0" y2="609" stroke="#CBD2D9" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<line x1="1451.0" y1="555" x2="1451.0" y2="609" stroke="#CBD2D9" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<rect x="60" y="615" width="1502" height="92" rx="14" fill="#1F2933"/>
+<text x="90" y="653" font-size="21" fill="#FFFFFF" text-anchor="start" font-weight="700">Daily digest</text>
+<text x="90" y="681" font-size="15" fill="#D9E2EC" text-anchor="start" font-weight="normal">One GitHub issue per day, opened by a 20-second reading summary: what to read in the original, where the study is enough, what to skip.</text>
+<rect x="1312" y="637" width="222" height="48" rx="24" fill="#FFFFFF"/>
+<text x="1423" y="667" font-size="15" fill="#1F2933" text-anchor="middle" font-weight="700">→ You (or your assistant)</text>
+<text x="60" y="755" font-size="13" fill="#52606D" text-anchor="start" font-weight="700">WHERE IT RUNS</text>
+<rect x="210" y="731" width="430" height="36" rx="18" fill="#F5F7FA" stroke="#CBD2D9"/>
+<text x="226" y="755" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal"><tspan font-weight="700">Cloud routine</tspan> · every 6 hours, everything except video</text>
+<rect x="656" y="731" width="440" height="36" rx="18" fill="#F5F7FA" stroke="#CBD2D9"/>
+<text x="672" y="755" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal"><tspan font-weight="700">Your Mac</tspan> · /study for videos and pages the cloud can't read</text>
+<rect x="1112" y="731" width="290" height="36" rx="18" fill="#F5F7FA" stroke="#CBD2D9"/>
+<text x="1128" y="755" font-size="14" fill="#1F2933" text-anchor="start" font-weight="normal"><tspan font-weight="700">Anytime</tspan> · /study &lt;link&gt; in Claude Code</text>
+</svg>
